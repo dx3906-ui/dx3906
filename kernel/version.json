@@ -1,0 +1,5 @@
+{
+  "version": 2027010108,
+  "note": "startup invalidate stale DLC appinfo shards so Steam refetches",
+  "zip_sha256": "2bc6e8c6bc620b7f90ccf079877293e08e2e327b6c24bf3ca00ab2ef0de0ffcc"
+}
